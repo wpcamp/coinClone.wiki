@@ -70,7 +70,7 @@ This will allow me to keep my watchlist as up to date and topical for me as poss
 _Create Comments_
 
 As a logged-in user, I want to be able to post a comment for a specific crypto project.
-When I'm on /assets/:id: 
+When I'm on /assets/:id : 
 I should be able to write text, indicate whether I’m Bullish/Bearish, and click on the "submit" button.
 I can write and submit a new comment for a project.
 So that I can share my thoughts and opinions with other users about this project
@@ -78,21 +78,21 @@ So that I can share my thoughts and opinions with other users about this project
 _Read Comments_
 
 As a logged-in user, I want to be able to view a selection of the most recent comments from other users on a crypto project.
-When I'm on the /assets/:id:
+When I'm on the /assets/:id :
 I can view all comments about this project.
 I can read the thoughts and opinions of other expert traders on this platform.
 
 _Update Comments_
 
 As a logged-in user, I want to be able to edit my comments by clicking an Update button associated with the comment.
-When I'm on the /assets/:id:
+When I'm on the /assets/:id :
 I can click "Update" to make permanent changes to comments that I have posted.
 So that I can fix any errors I make in my comments.
 
 _Delete Comments_
 
 As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with a comment.
-When I'm on the /assets/:id:
+When I'm on the /assets/:id :
 If I have already left a comment I can click "Delete" to permanently delete a Comment I have posted.
 Crypto markets are so fluid that I may not always agree with what I’ve said in the past
 
@@ -103,7 +103,7 @@ Crypto markets are so fluid that I may not always agree with what I’ve said in
 _Create Portfolio (buy crypto)_
 
 As a logged-in user, I want to be able to purchase crypto.
-When I'm on /assets/:id: 
+When I'm on /assets/:id : 
 I should be able to purchase a specific amount of crypto in USD by inputting the amount and clicking ‘Buy’ and then ‘Confirm’ on the popped up modal
 
 _Read Portfolio_
@@ -123,7 +123,7 @@ I can click "Add Cash" to increase the amount of USD that I have in my account, 
 _Delete Portfolio_
 
 As a logged-in user, I want to be able to sell my crypto holdings.
-When I'm on the /assets/:id:
+When I'm on the /assets/:id :
 I should be able to sell a specific amount of crypto by inputting the amount in USD and clicking ‘Sell’ and then ‘Confirm’ on the popped up modal
 
 
