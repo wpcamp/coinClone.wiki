@@ -127,6 +127,22 @@ When I'm on the /assets/:id :
 I should be able to sell a specific amount of crypto by inputting the amount in USD and clicking ‘Sell’ and then ‘Confirm’ on the popped up modal
 
 
+## 4. Crypto Data
+
+_Read Crypto API data_
+
+As a logged-in user, I want to be able to view the real-time dollar value of crypto projects, as well as other associated financial data
+When I'm on the /home or /my-assets page:
+I can view the value of coins as a dollar amount 
+When I’m on the /asset/:id page: 
+I can view the value of coins as a dollar amount as well as other key financial data
+
+_Update Portfolio_
+
+As a logged-in user, I want to be able to view the most up-to-date value of a coin
+This is achieved by interacting with CoinMarketCap API and data will be visible on both the /my-assets, /asset/:id, and /home pages. 
+
+
 ## Future Implementations
 
 # 5. Transactions
