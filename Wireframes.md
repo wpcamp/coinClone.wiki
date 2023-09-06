@@ -50,7 +50,8 @@ My watchlist page:
 
 Sign up page:
 
-![Capstone-Wireframes-Sign Up Page drawio](https://github.com/wpcamp/coinClone/assets/125541324/2c5d0ad7-d617-4fcf-a1a6-c32f0bbbe12d)
+![Capstone-Wireframes-Sign Up Page drawio (1)](https://github.com/wpcamp/coinClone/assets/125541324/36a331dc-f72f-4190-9a99-9a7131314068)
+
 
 
 Sign in modal:
